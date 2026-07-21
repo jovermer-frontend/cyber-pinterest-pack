@@ -7,7 +7,8 @@
 }
 
 :root {
-    --color-50: #0d0e15;
+    --color-50: rgba(30, 30, 30, 1);
+    --color-100: rgba(13, 14, 21, 1);
 
     --size-50: 0.4rem;
     --size-100: 0.8rem;
@@ -16,7 +17,11 @@
     --size-400: 1.6rem;
     --size-500: 2.4rem;
     --size-600: 3rem;
-    --size-700: 4rem;
+    --size-700: 3.5rem;
+    --size-800: 4rem;
+
+    --font-weight-4: 400;
+    --font-weight-6: 600;
 }
 
 * {
@@ -36,17 +41,21 @@ html {
 
 body {
     font-family: 'Sora', sans-serif;
-    font-weight: 400;
-    background-color: rgba(30, 30, 30, 1);
+    font-weight: var(--font-weight-4);
+    background-color: var( --color-50);
+}
+
+.cyber-pack__grid {
+    margin: 0 auto;
 }
 
 .cyber-pack__main-content {
     margin: var(--size-400) auto;
-    max-inline-size: 90rem;
-    background-color: rgba(13, 14, 21, 1);
-    border-radius: 2.4rem;
+    max-inline-size: 185rem;
+    background-color: var(--color-100);
+    border-radius: var(--size-500);
     overflow: hidden;
-    padding: 1.6rem;
+    padding: var(--size-400);
     position: relative;
     container-type: inline-size;
     
@@ -54,11 +63,11 @@ body {
 
 .cyber-pack__container {
     position: relative;
-    margin-bottom: 1.6rem;
+    margin-bottom: var(--size-400);
     border: 2px solid white;
-    border-radius: 1.6rem;
+    border-radius: var(--size-400);
     overflow: hidden;
-    inline-size: 24rem;
+    width: 280px;
    
 }
 
@@ -97,10 +106,10 @@ body {
     align-items: center;
     justify-self: end;
     background-color: rgba(239, 0, 187, 1);
-    border-radius: var(--size-600);
+    border-radius: var(--size-200);
     border: none;
-    padding-block: 0.8rem;
-    padding-inline: 0.8rem;
+    padding-block: 1rem;
+    padding-inline: 4.8rem;
     cursor: pointer;
     transition: background-color 0.2s ease;
     font-weight: 600;
@@ -123,10 +132,10 @@ body {
     justify-content: center;
     align-items: center;
     background-color: rgb(252, 252, 252, 1);
-    border-radius: var(--size-600);
+    border-radius: var(--size-200);
     border: none;
     inline-size: 11rem;
-    block-size: 3.5rem;
+    block-size: var(--size-500);
     cursor: pointer;
     transition: background-color 0.2s ease;
     font-weight: 600;
@@ -134,7 +143,7 @@ body {
     font-size: var(--size-300);
     user-select: none;
     max-inline-size: 100%;
-    padding-inline: 1.2rem;
+    padding-inline: 0.5rem;
 }
 
 .cyber-pack__overlay-bottom {
@@ -168,10 +177,10 @@ body {
     justify-content: center;
     align-items: center;
     background-color: rgba(252, 252, 252, 1);
-    border-radius: var(--size-600);
+    border-radius: 1.2rem;
     border: none;
-    block-size: 3.5rem;
-    inline-size: 3.5rem;
+    block-size: var(--size-500);
+    inline-size: var(--size-500);
     cursor: pointer;
     transition: background-color 0.2s ease;
     font-weight: 600;
